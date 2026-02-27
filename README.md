@@ -24,14 +24,15 @@ Image Handling: PIL (Pillow)
 The system analyzes the reaction in each reagent slide to determine the group.
 
 AB+ Detection: High agglutination in all slides.
-
+<img width="1280" height="616" alt="image" src="https://github.com/user-attachments/assets/6d9e7e4a-265b-4827-9d1c-2efdcab7fe23" />
 O- Detection: No agglutination in any of the slides.
-
+<img width="1280" height="681" alt="image" src="https://github.com/user-attachments/assets/dd57e16d-9987-4c75-b14c-7d8c7ace1f6d" />
 A- and B- Detection: Agglutination only in the respective reagent slide.
-
+<img width="1280" height="671" alt="image" src="https://github.com/user-attachments/assets/e4182bce-3f96-42dd-9b92-4c174a7518ec" />
+<img width="1280" height="650" alt="image" src="https://github.com/user-attachments/assets/3e49fd3d-7642-4e02-a174-b701ac744e53" />
 2. Invalid Test (Safety Check)
 The system is programmed to detect errors in the testing process. If the 'Control' slide shows unexpected behavior, it alerts the user immediately.
-
+<img width="1280" height="628" alt="image" src="https://github.com/user-attachments/assets/df7db8ea-c7b9-436f-90dc-406cbd1d4923" />
 📂 Project Structure
 Plaintext
 ├── Output/              # Processed images output directory
@@ -48,7 +49,6 @@ Install dependencies:
 Bash
 pip install opencv-python numpy pillow
 Run the application:
-
 Bash
 python main.py
 Developed by: Ahmed Jamal
